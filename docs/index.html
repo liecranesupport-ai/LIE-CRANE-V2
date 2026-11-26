@@ -20,7 +20,7 @@
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"LIE_CRANE V2","alternateName":"LIE Crane Daily Code Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Android","softwareVersion":"2.5.0","description":"Independent Android daily-code calculation utility for authorized crane service professionals featuring crane serial entry, selectable current or historical dates, displayed result levels, in-app trial, licensing and support.","url":"https://liecranesupport-ai.github.io/LIE-CRANE-V2/","downloadUrl":"https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk","author":{"@type":"Organization","name":"ENG M / LIE_CRANE V2"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I use a previous date in the LIE_CRANE V2 Daily Code Calculator?","acceptedAnswer":{"@type":"Answer","text":"Yes. The calculator allows the user to choose day, month and year manually, including an earlier date, or select Use Today. Results must only be used for authorized service workflows and verified for compatibility."}},{"@type":"Question","name":"Where can I download LIE_CRANE V2 for Android?","acceptedAnswer":{"@type":"Answer","text":"Download the official V2.5.0 APK from the LIE-CRANE-V2 GitHub Releases page. The app is not distributed through Google Play."}},{"@type":"Question","name":"Does LIE_CRANE V2 offer a trial and license support?","acceptedAnswer":{"@type":"Answer","text":"Eligible users can access the in-app trial process. To ask about buying or renewing a license, open Support & Contact or Renew / Buy License within the Client Portal."}},{"@type":"Question","name":"Is LIE_CRANE V2 an official Liebherr or LICCON product?","acceptedAnswer":{"@type":"Answer","text":"No. LIE_CRANE V2 is an independent third-party Android tool and is not affiliated with or endorsed by Liebherr or any equipment manufacturer."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I use a previous date in the LIE_CRANE V2 Daily Code Calculator?","acceptedAnswer":{"@type":"Answer","text":"Yes. The calculator allows the user to choose day, month and year manually, including an earlier date, or select Use Today. Results must only be used for authorized service workflows and verified for compatibility."}},{"@type":"Question","name":"Where can I download LIE_CRANE V2 for Android?","acceptedAnswer":{"@type":"Answer","text":"Download the official V2.5.0 APK from the LIE-CRANE-V2 GitHub Releases page. The app is not distributed through Google Play."}},{"@type":"Question","name":"Does LIE_CRANE V2 offer a trial and license support?","acceptedAnswer":{"@type":"Answer","text":"Eligible users can access the in-app trial process. To ask about buying or renewing a license, open Support & Contact or Renew / Buy License within the Client Portal."}},{"@type":"Question","name":"Is LIE_CRANE V2 an official Liebherr or LICCON product?","acceptedAnswer":{"@type":"Answer","text":"No. LIE_CRANE V2 is an independent third-party Android tool and is not affiliated with or endorsed by Liebherr or any equipment manufacturer."}},{"@type":"Question","name":"What does Android Developer Verification mean for LIE_CRANE V2?","acceptedAnswer":{"@type":"Answer","text":"The developer identity and signing key ownership have been verified, and the application package is registered. This is not Google endorsement, security certification or Google Play approval. Android installation permissions and Play Protect checks may still apply."}}]}
 </script>
 <style>
 :root{color-scheme:dark;--bg:#0a141c;--panel:#142631;--ink:#f7f9fa;--muted:#bfced2;--line:#31444d;--gold:#e9bd6f;--mint:#64d8c5}
@@ -43,15 +43,30 @@ ol{padding-left:25px}li{margin:10px 0}details{border:1px solid var(--line);backg
 .notice{background:#213038;border-left:4px solid var(--gold);padding:17px 20px;border-radius:3px;color:#e1e9eb}
 footer{padding:26px 0 38px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}footer a{margin-right:15px}
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:46px 0}.cards,.two{grid-template-columns:1fr}nav{gap:10px}header .wrap{align-items:flex-start;flex-direction:column}}
+
+.verification-summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;font-size:.86rem}
+.verification-mark{display:inline-flex;align-items:center;gap:7px;border:1px solid #3b716e;border-radius:999px;background:#142b30;color:var(--mint);padding:5px 12px;font-weight:800;text-decoration:none}
+.verification-mark:hover{border-color:var(--mint)}
+.verification-panel{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:26px;margin-top:24px}
+.verification-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.verification-status{margin:0}
+.verification-status div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+.verification-status dt{color:var(--muted);font-weight:650}
+.verification-status dd{margin:0;color:var(--mint);font-weight:800;text-align:right}
+.verification-status div:last-child{border-bottom:0}
+.package-name{overflow-wrap:anywhere;color:var(--ink);font-size:.94rem}
+.verification-note{border-top:1px solid var(--line);padding-top:16px;margin:20px 0 0}
+@media(max-width:650px){.verification-grid{grid-template-columns:1fr;gap:14px}.verification-panel{padding:18px}.verification-status dd{text-align:left}}
 </style>
 <meta name="google-site-verification" content="snmUDdjqcqPTQ5wIsc2QH5fQ-36F6mk_G9LqrV05Re8" />
 <meta name="msvalidate.01" content="51D52BA0615A2DD70137890D7D09A788" />
 </head>
 <body>
-<header><div class="wrap"><a href="#top" class="logo">LIE_CRANE <span>V2</span></a><nav aria-label="Site navigation"><a href="#features">Features</a><a href="#demo">Demo</a><a href="#trial">Trial &amp; Licenses</a><a href="#faq">FAQ</a><a href="./ar/" lang="ar" dir="rtl" aria-label="النسخة العربية">العربية</a></nav></div></header>
+<header><div class="wrap"><a href="#top" class="logo">LIE_CRANE <span>V2</span></a><nav aria-label="Site navigation"><a href="#features">Features</a><a href="#verification">Developer Verification</a><a href="#demo">Demo</a><a href="#trial">Trial &amp; Licenses</a><a href="#faq">FAQ</a><a href="./ar/" lang="ar" dir="rtl" aria-label="النسخة العربية">العربية</a></nav></div></header>
 <main id="top">
 <div class="wrap"><div class="hero">
 <div><div class="kicker">Android tool · Independent development by ENG M</div>
+<div class="verification-summary"><a class="verification-mark" href="#verification">Android Developer Verified</a><span class="subtle">Package registered</span></div>
 <h1>LICCON 1, 2 &amp; 3.<br><span>Daily codes for your date.</span></h1>
 <p class="lead">Looking for a <strong>Liebherr Daily Code Calculator</strong> for Android? <strong>LIE_CRANE V2</strong> gives appropriately authorized mobile-crane service professionals a focused workflow for serial-based calculations—with manual date selection, <strong>including previous dates</strong>.</p>
 <div class="actions"><a class="btn primary" href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk">↓ Download APK V2.5.0</a><a class="btn secondary" href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0">Official Release &amp; Checksums →</a><a class="btn secondary" href="./ios/?source=home-en">📱 Want an iPhone version? Register interest →</a></div>
@@ -59,6 +74,28 @@ footer{padding:26px 0 38px;border-top:1px solid var(--line);font-size:.86rem;col
 <figure class="art"><img src="./assets/date-preview.svg" width="760" height="940" alt="Illustrative crane calculator interface displaying editable day 17, month 10 and year 2020, plus serial number input" fetchpriority="high"><figcaption>Illustrative UI based on the app's date-input screen; no access code is displayed.</figcaption></figure>
 </div></div>
 <div class="wide-banner"><img src="https://raw.githubusercontent.com/liecranesupport-ai/LIE-CRANE-V2/main/assets/lie-crane-banner.svg" alt="ENG M branding and LIE_CRANE V2 Daily Code Calculator" width="1200" height="360" loading="lazy" decoding="async"></div>
+<section id="verification"><div class="wrap">
+<div class="kicker">Developer identity &amp; application registration</div>
+<h2>Android Developer Verification</h2>
+<p class="lead">LIE_CRANE V2 is registered under Google's Android Developer Verification program. The developer identity and ownership of the application's signing key have been verified.</p>
+<div class="verification-panel"><div class="verification-grid">
+<div><div class="pill">Android Developer Console</div><h3>Registration details</h3>
+<dl class="verification-status">
+<div><dt>Developer identity</dt><dd>Verified</dd></div>
+<div><dt>Signing key ownership</dt><dd>Verified</dd></div>
+<div><dt>Application package</dt><dd>Registered</dd></div>
+<div><dt>Registered signing keys</dt><dd>1</dd></div>
+</dl></div>
+<div><div class="pill">Application authenticity</div><h3>Independent APK distribution</h3>
+<p class="subtle">Registered package</p><p><code class="package-name">com.engm.liecrane.client</code></p>
+<p class="subtle">Console last updated: November 24, 2026.</p>
+<p>Download only from the official project repository. The published APK checksum can be found on the release page; it is distinct from the signing certificate fingerprint.</p>
+<p><a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0">Official release and APK checksum</a></p>
+</div></div>
+<p class="subtle verification-note">Developer verification and package registration do not imply Google endorsement, an application security certification, or Google Play approval. This app remains independently distributed outside Google Play. Android may still require permission to install from your download source, and Google Play Protect checks may still apply. The verification label on this page is project-created, not an official Google badge.</p>
+<p><a href="https://developer.android.com/developer-verification">Learn about Android Developer Verification</a></p>
+</div>
+</div></section>
 <section id="features"><div class="wrap"><div class="kicker">Key differentiator</div>
 <h2>Historical-date selection instead of today's date only</h2>
 <p class="lead">Choose the calculation day, month and year yourself to match the relevant authorized technical context. An earlier date is supported as an input; successful use on every crane and controller is <strong>not guaranteed</strong>.</p>
@@ -74,11 +111,14 @@ footer{padding:26px 0 38px;border-top:1px solid var(--line);font-size:.86rem;col
 <section id="trial"><div class="wrap"><div class="kicker">Access and assistance</div><h2>Try the app. Contact support for licenses.</h2>
 <div class="two"><div><h3>How to start</h3><ol><li>Download the APK from the official GitHub Release.</li><li>Install on a supported Android device using the platform's normal installer.</li><li>Follow the app's device recognition and eligibility-controlled trial flow.</li><li>Use the Calculator once your access is approved.</li></ol></div>
 <div><h3>License purchases and renewals</h3><p class="lead">Licensing, device-related requests, and customer assistance are managed <strong>inside LIE_CRANE V2</strong>. Open <strong>Renew / Buy License</strong> or <strong>Support &amp; Contact</strong> in the Client Portal to ask the team about purchasing a license, renewals or activation support.</p><p class="subtle">No additional license-sales website is required.</p></div></div>
+<p class="lead">Authorized service professionals are invited to download the latest version and explore the application. Trial access is subject to eligibility and device verification.</p>
+<p><a class="btn primary" href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk">Download and try V2.5.0</a></p>
 </div></section>
 <section id="faq"><div class="wrap"><div class="kicker">Questions people ask</div><h2>Frequently asked questions</h2>
 <div class="two"><div>
 <details open><summary>Can I select a date other than today?</summary><p>Yes. Enter day, month and year manually, including a previous date, or use the <strong>Use Today</strong> option.</p></details>
 <details><summary>Where can I get the official Android APK?</summary><p>From the <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0">LIE_CRANE V2 GitHub Release</a>. The application is not listed on Google Play.</p></details>
+<details><summary>What does Android Developer Verification mean for LIE_CRANE V2?</summary><p>The developer identity and signing key ownership have been verified, and the application package is registered. This is not Google endorsement, security certification or Google Play approval. Android installation permissions and Play Protect checks may still apply.</p></details>
 </div><div>
 <details open><summary>How can I buy a license?</summary><p>Use the Client Portal's <strong>Renew / Buy License</strong> or <strong>Support &amp; Contact</strong> section. Purchase questions are handled by the support team inside the application.</p></details>
 <details><summary>Is it officially developed by Liebherr or LICCON?</summary><p>No. LIE_CRANE V2 is independent third-party software; mentions of Liebherr and LICCON identify the technical context and do not imply any manufacturer sponsorship or approval.</p></details>
