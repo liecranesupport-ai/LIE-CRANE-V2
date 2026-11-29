@@ -19,11 +19,10 @@
   <a href="docs/FAQ.md"><strong>FAQ</strong></a> ·
   <a href="docs/INSTALL.md"><strong>Install</strong></a> ·
   <a href="docs/MEDIA_KIT.md"><strong>Media Kit</strong></a>
-</p><p align="center">
-  <a href="#android-developer-verification"><strong>Android Developer Verification</strong></a>
-</p><p align="center">
-  <a href="#-why-lie_crane-v2">Why this app</a> ·
-  <a href="#-daily-codes-for-selected-dates">Change the date</a> ·
-  <a href="#-download--install">Download</a> ·
-  <a href="#-trial-licenses--support">Trial &amp; Support</a>
 </p>
+
+## Android developer verification
+
+The publisher reports completing Android developer verification and registering the package `com.engm.liecrane.client`. The badges above summarize the publisher’s registration record. Google’s program verifies developer identity and signing-key ownership. App security review and Google Play distribution are separate matters.
+
+[Registration details in English](https://liecranesupport-ai.github.io/LIE-CRANE-V2/#verification) · [بيانات التسجيل بالعربية](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#verification) · [Google’s verification program](https://developer.android.com/developer-verification)
