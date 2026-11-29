@@ -48,3 +48,9 @@ A: The APK must use a compatible signing identity and package name. Do not unins
 
 **Q: Is the application officially supplied by Liebherr?**  
 A: No. It is an independent third-party Android application.
+
+## Check the publisher and file
+
+The publisher lists `com.engm.liecrane.client` as the registered Android package. The SHA-256 above identifies the **2.5.0 APK file**. Each release has its own file checksum. If the value differs, discard that copy. Keep Play Protect enabled.
+
+[Publisher registration details](https://liecranesupport-ai.github.io/LIE-CRANE-V2/#verification) · [Android developer verification](https://developer.android.com/developer-verification)
