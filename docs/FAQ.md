@@ -8,7 +8,7 @@
 An independent Android application for crane-related daily code calculations, device-based license and trial checks, and customer support.
 
 ### Where is the official Android APK?
-The [V2.5.0 download](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk) is published as an asset in this project's GitHub Release. It is not distributed through Google Play.
+The [V2.5.0 download](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk) is published as an asset in the [official GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0). It is not distributed through Google Play.
 
 ### What does the app need?
 Android 7.0+ based on the provided package manifest. Access verification uses a server connection. Successful activation on an external device must be confirmed through end-to-end testing; do not infer it from download availability.
