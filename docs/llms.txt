@@ -12,7 +12,9 @@
 - [Short public demo](https://github.com/liecranesupport-ai/LIE-CRANE-V2/blob/main/LIE_CRANE_V2_Professional_Demo.mp4): privacy-redacted interface walkthrough.
 
 ## Verified product highlights
-- Android V2.2.4 is published on GitHub Releases.
+- Android V2.5.0 is published on GitHub Releases and includes LICCON 1, 2 and 3.
+- Android 7.0 or newer is required. The publisher reports developer verification and registration of `com.engm.liecrane.client`; this is not Google Play approval.
+- [Installation and update guide](https://github.com/liecranesupport-ai/LIE-CRANE-V2/blob/main/docs/INSTALL.md).
 - The app allows entering a crane serial number, including leading zeros.
 - The user can enter a date that differs from today, including a previous date. "Use Today" is optional.
 - The interface displays three separately labeled result levels.

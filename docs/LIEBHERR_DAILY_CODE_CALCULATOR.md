@@ -2,7 +2,9 @@
 
 > **Looking for a Liebherr Daily Code calculator with manual date selection?** LIE_CRANE V2 is an independent Android app that provides a focused workflow for entering a crane serial number, selecting the crane's calculation date and viewing separately displayed result levels. **A date other than today—including a previous date—can be entered.**
 
-**[Download LIE_CRANE V2.2.4 APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk)** · **[Official GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2)** · **[Home / App Overview](../README.md)**
+**[Download LIE_CRANE V2.5.0 APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk)** · **[Official GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0)** · **[Home / App Overview](../README.md)**
+
+V2.5.0 includes LICCON 1, 2 and 3. See the [installation and update guide](INSTALL.md) before installing.
 
 ## The difference: Not limited to today's date
 
@@ -22,7 +24,7 @@ The manual date-selection feature is central to the app. Its usefulness and comp
 
 ## How the app works
 
-1. Download and open the Android APK from the [official GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2).
+1. Download and open the Android APK from the [official GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0).
 2. Complete customer access and device verification in the Client Portal.
 3. Open the app's **Crane Calculator**.
 4. Enter the serial number and select the date shown on the crane.
@@ -57,7 +59,7 @@ The demonstrated user interface shows individually labeled Level 1, Level 2 and 
 No. It is an **independent third-party Android application**. The references to Liebherr and LICCON identify the engineering context, not an OEM partnership or endorsement.
 
 **Where can I download the Android app?**  
-Only from the [official LIE_CRANE V2 GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2).
+Only from the [official LIE_CRANE V2 GitHub Release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0).
 
 **Where can I contact support?**  
 Use **Support & Contact** inside the app. Questions about buying a license are welcome there.

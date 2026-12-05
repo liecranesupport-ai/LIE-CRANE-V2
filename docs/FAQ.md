@@ -1,6 +1,6 @@
 # LIE_CRANE V2 — Download, Daily Code, Trial and License FAQ
 
-**[Home](../README.md)** · **[Download APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk)** · **[Daily Code Date-Selection Guide](LIEBHERR_DAILY_CODE_CALCULATOR.md)**
+**[Home](../README.md)** · **[Download APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk)** · **[Daily Code Date-Selection Guide](LIEBHERR_DAILY_CODE_CALCULATOR.md)**
 
 ## App and download
 
@@ -8,7 +8,7 @@
 An independent Android application for crane-related daily code calculations, device-based license and trial checks, and customer support.
 
 ### Where is the official Android APK?
-The [V2.2.4 download](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk) is published as an asset in this project's GitHub Release. It is not distributed through Google Play.
+The [V2.5.0 download](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk) is published as an asset in this project's GitHub Release. It is not distributed through Google Play.
 
 ### What does the app need?
 Android 7.0+ based on the provided package manifest. Access verification uses a server connection. Successful activation on an external device must be confirmed through end-to-end testing; do not infer it from download availability.
@@ -18,9 +18,18 @@ Android may prompt users to approve installation from their browser or file mana
 
 ### How do I verify the APK?
 Compare the downloaded SHA-256 checksum against the value published in the official release documentation:
-`52edb324d7a5e7d335fdb9d8403fabee0d16c2cdc5ad599d9da5909080304b16`
+`51ccd456394d99fc312d400de8a143958af35708666b2d7a69507d11cbad6839`
+
+### Does developer verification mean Google Play approval?
+No. The publisher reports verified developer identity and signing-key ownership and registration of `com.engm.liecrane.client`. This is not Google endorsement, app security certification or Google Play approval. Keep Play Protect enabled.
+
+### How do I install or update the app?
+Read the [installation and update guide](INSTALL.md) ([العربية](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)). If the app cannot open, use the [project Facebook page](https://www.facebook.com/profile.php?id=61595205793839) for installation assistance only. Do not share credentials, license keys or customer information publicly.
 
 ## Date and calculator
+
+### Which LICCON generations are supported?
+V2.5.0 includes LICCON 1, 2 and 3. Compatibility with every equipment model and controller version is not guaranteed.
 
 ### Can I set a previous date instead of today's date?
 **Yes.** The calculator interface includes manually editable **day, month and year** fields and a separate **Use Today** shortcut. This is a core feature.

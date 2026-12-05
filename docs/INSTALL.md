@@ -18,6 +18,16 @@
 
 **Do not** install APKs reuploaded by unknown third parties. The package is not distributed through Google Play.
 
+## Installing or updating safely
+- Android 8.0 and later: if prompted, allow installation from the specific browser or file manager under **Install unknown apps**, then turn that permission off after installation. Android 7 may use a global **Unknown sources** setting; disable it afterwards. Menu labels vary by device.
+- Keep Google Play Protect enabled. If Android blocks the installation, do not bypass security checks; contact support.
+- If an in-app update notice appears, follow the app's normal update flow. Alternatively, obtain the current APK from the official GitHub release, verify its checksum, and install over the existing application using Android's installer. The release notes state that V2.5.0 uses the same package and signing certificate as V2.2.4.
+- Do not uninstall a licensed installation or clear app data to resolve an update error. Contact support first. A server connection is needed for access checks.
+- On Windows, use `Get-FileHash .\2.5.0_liccon3.apk -Algorithm SHA256` in PowerShell and compare the result with the release SHA-256 (case-insensitive).
+- If installation fails or the app cannot open, contact the [project Facebook page](https://www.facebook.com/profile.php?id=61595205793839) privately for installation assistance. Never post access codes, credentials, license keys or customer/device identifiers publicly.
+
+[Arabic installation instructions](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)
+
 ## Trial and license purchase
 The app manages its own device, trial and license eligibility checks. A trial may be available to eligible new customers; trial duration and availability are controlled by the app's server.
 

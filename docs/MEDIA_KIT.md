@@ -3,8 +3,8 @@
 **Product:** LIE_CRANE V2  
 **Developer signature:** ENG M  
 **Platform:** Android  
-**Official distribution:** [V2.2.4 APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk) · [Public release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2)  
-**Current supplied build:** V2.2.4
+**Official distribution:** [V2.5.0 APK](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk) · [Public release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0)  
+**Current supplied build:** V2.5.0 — includes LICCON 1, 2 and 3.
 **Official English website:** https://liecranesupport-ai.github.io/LIE-CRANE-V2/
 **Official Arabic website:** https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/
 
@@ -45,8 +45,8 @@ One feature I especially wanted to include: **you can choose a calculation date 
 ✅ In-app trial eligibility and license status  
 ✅ License renewal or purchase inquiries through in-app support
 
-The V2.2.4 Android APK is now published on GitHub:
-https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk
+The V2.5.0 Android APK is now published on GitHub:
+https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk
 
 I'd value feedback from authorized mobile crane maintenance engineers and service technicians: **how often do you need to work with a date other than today?**
 
@@ -65,7 +65,7 @@ I'm a crane maintenance engineer working on an independent Android daily-code ca
 
 The dedicated [Facebook Page Launch Pack](FACEBOOK_LAUNCH.md) includes a ready-to-use Page bio, About description, pinned launch announcement, follow-up posts, common customer replies, safety disclaimers and a two-week publishing calendar.
 
-**Facebook Page (owner-provided URL):** [LIE_CRANE V2 on Facebook](https://www.facebook.com/profile.php?id=61595205793839). Facebook's rendered Page identity and public visibility were not independently verified by this integration. The official download remains the [GitHub V2.2.4 release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2).
+**Facebook Page (owner-provided URL):** [LIE_CRANE V2 on Facebook](https://www.facebook.com/profile.php?id=61595205793839). Facebook's rendered Page identity and public visibility were not independently verified by this integration. The official download remains the [GitHub V2.5.0 release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0).
 
 ## Social sharing keywords
 Liebherr daily code, daily code calculator, LICCON code, crane serial calculator, historical date calculator, mobile crane service, crane maintenance app, Android crane calculator, crane service technicians.

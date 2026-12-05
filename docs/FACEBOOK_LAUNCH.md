@@ -2,8 +2,8 @@
 
 **Purpose:** Turn the official Facebook Page into a professional destination for **mobile-crane engineers, operators, authorized service technicians, lifting specialists and maintenance teams**. Drive interested visitors to the official APK release, with trial and licensing handled **inside the app**.
 
-**Official Android release:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2  
-**Direct V2.2.4 download:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/LIECRANEV2/V2.2.4.apk
+**Official Android release:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0  
+**Direct V2.5.0 download:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk
 
 > **Facebook Page URL supplied by the owner:** https://www.facebook.com/profile.php?id=61595205793839
 >
@@ -36,7 +36,7 @@ Interested in buying or renewing a license? Contact **Support & Contact** from i
 
 Download the Android APK from our official GitHub Release. LIE_CRANE V2 is not affiliated with, endorsed by or an official product of Liebherr or any other crane manufacturer.
 
-**Website / action button URL:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2
+**Website / action button URL:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0
 
 **Suggested action button:** `Learn More` (or `Download`, only if Facebook offers it for this Page) pointing to the verified official GitHub release. A Facebook Page is not an in-app license payment platform.
 
@@ -51,7 +51,7 @@ Use the **ENG M / LIE_CRANE V2** brand, dark navy background and restrained gold
 **CHOOSE A DATE — EVEN A PREVIOUS DATE**  
 *Authorized crane service professionals · Independent third-party app*
 
-Place a small *GitHub Releases · Android 2.2.4* text mark in a safe area. Avoid official Liebherr logos or brand treatments that imply endorsement. Use genuine screenshots only after personal/customer data and access-code outputs have been removed.
+Place a small *GitHub Releases · Android 2.5.0* text mark in a safe area. Avoid official Liebherr logos or brand treatments that imply endorsement. Use genuine screenshots only after personal/customer data and access-code outputs have been removed.
 
 ---
 
@@ -69,8 +69,8 @@ Built for authorized crane technicians, mobile-crane engineers and service profe
 ✅ Check eligible in-app trial and license status  
 ✅ Contact our support team in the app for license purchase, renewal or technical questions
 
-📱 **Official Android V2.2.4:**  
-https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2
+📱 **Official Android V2.5.0:**  
+https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0
 
 Are you a mobile-crane service engineer? **How often do you work with the date displayed on the crane rather than today's date?** Tell us in the comments.
 
@@ -88,7 +88,7 @@ Are you a mobile-crane service engineer? **How often do you work with the date d
 
 LIE_CRANE V2 lets you choose the day, month and year yourself — even an earlier date. Enter the crane serial, select the date shown on the crane and review the labeled results, subject to authorized access.
 
-📲 Official Android release: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2
+📲 Official Android release: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0
 
 What would make this workflow more useful for field service teams?
 
@@ -102,7 +102,7 @@ The Android app includes an in-app trial process for eligible users and built-in
 
 For license prices, purchase, renewal or activation assistance, open **Support & Contact** inside the application.
 
-📲 Official APK: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2
+📲 Official APK: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0
 
 *Independent app for authorized service use; not an official OEM tool.*
 
@@ -139,7 +139,7 @@ Share substantive technical knowledge in relevant Facebook groups only when comm
 ## 6. Handling page messages and questions
 
 **“Where can I download it?”**  
-“Thanks for your interest! The official Android APK is published here: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2. Please download only from that source.”
+“Thanks for your interest! The official Android APK is published here: https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0. Please download only from that source.”
 
 **“Can it calculate a code for an older date?”**  
 “Yes. You can manually select day, month and year, including a historical date. Use only for equipment workflows you are authorized to perform.”

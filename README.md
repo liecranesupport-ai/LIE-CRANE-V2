@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Android%20Package-Registered-238F81?style=flat-square" alt="Android application package registered">
 </p><p align="center">
   <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_APK-V2.5.0-20C8B0?style=for-the-badge" alt="Download LIE_CRANE V2.5.0 APK" /></a>
-  <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0"><img src="https://img.shields.io/badge/GitHub-View_Release-D4A548?style=for-the-badge" alt="View verified public GitHub release" /></a>
+  <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0"><img src="https://img.shields.io/badge/GitHub-View_Release-D4A548?style=for-the-badge" alt="View official public GitHub release" /></a>
 </p><p align="center">
   <strong><a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/download/v2.5.0/2.5.0_liccon3.apk">Download Android APK (V2.5.0)</a></strong> · <a href="docs/INSTALL.md">Install guide</a> · <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/v2.5.0">Release information</a>
 </p><p align="center"><strong>Official website:</strong> <a href="https://liecranesupport-ai.github.io/LIE-CRANE-V2/">English landing page</a> · <a href="https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/">العربية — Arabic</a> · <a href="https://liecranesupport-ai.github.io/LIE-CRANE-V2/ios/"><strong>iPhone interest survey (no iOS app yet)</strong></a> · <a href="https://liecranesupport-ai.github.io/LIE-CRANE-V2/llms.txt">AI-readable summary</a></p><p align="center"><strong>Connect with LIE_CRANE V2:</strong> <a href="https://www.facebook.com/profile.php?id=61595205793839">Facebook Page</a> · <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/discussions">Community Discussions</a> · <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/issues/new/choose">Report a Bug</a> · <a href="https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/latest">Latest Android Release</a></p><p align="center">
@@ -39,6 +39,8 @@ This release adds LICCON 3 alongside LICCON 1 and 2. The Client Portal brings to
 
 ## Installation
 
+[English installation guide](docs/INSTALL.md) · [دليل التثبيت والتحديث بالعربية](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)
+
 Use the [Android installation guide](docs/INSTALL.md) for the release details, file checksum and update instructions. If Android rejects an update over a licensed installation, contact support before removing the installed app.
 
 <a id="trial-and-support"></a>
@@ -51,6 +53,8 @@ The **trial, license management, device verification and support are all handled
 - **Want to buy or renew a license?** Use **Renew / Buy License** inside the Client Portal.
 - **Need a license quote or have purchase questions?** Open **Support & Contact** in the app and message the support team.
 - **Device change or activation trouble?** Contact the support team through the same in-app support flow.
+
+If installation fails or the app cannot open, contact the [project Facebook page](https://www.facebook.com/profile.php?id=61595205793839) privately for installation assistance. Account-specific requests remain in the app when accessible.
 
 Pricing and eligibility are confirmed by support; do not send payment to unverified third parties.
 
