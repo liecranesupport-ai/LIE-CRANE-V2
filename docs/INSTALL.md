@@ -26,6 +26,23 @@
 - On Windows, use `Get-FileHash .\2.5.0_liccon3.apk -Algorithm SHA256` in PowerShell and compare the result with the release SHA-256 (case-insensitive).
 - If installation fails or the app cannot open, contact the [project Facebook page](https://www.facebook.com/profile.php?id=61595205793839) privately for installation assistance. Never post access codes, credentials, license keys or customer/device identifiers publicly.
 
+## Verify the APK on your device
+
+- Android: use a trusted checksum utility that computes hashes locally. Select the downloaded APK, choose SHA-256, and compare all 64 hexadecimal characters with the official release value (case-insensitive). Do not upload the APK to unknown checksum websites. Delete a mismatched copy.
+- Windows: run the PowerShell command above from the download directory.
+- macOS/Linux: use `shasum -a 256 2.5.0_liccon3.apk` or `sha256sum 2.5.0_liccon3.apk` where available.
+- A matching file checksum verifies consistency with the published file, not a security certification. The signing certificate and private signing key are separate; the private key must never be shared.
+
+## Troubleshooting installation and updates
+
+| Symptom | Safe action |
+| --- | --- |
+| Download incomplete or checksum differs | Delete the downloaded copy and download again from the official release. |
+| Permission to install requested | Allow only the browser or file manager you used, if required, then revoke the permission after installation. |
+| App not installed / package conflicts | Check Android version, storage and package/signing compatibility. Keep the existing licensed installation; contact support before any removal. |
+| Play Protect or system security block | Do not disable protection or bypass the block; contact support. |
+| App installed but access check fails | Check internet connectivity and contact in-app support where available; do not clear data or assume the license is invalid. |
+
 [Arabic installation instructions](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)
 
 ## Trial and license purchase

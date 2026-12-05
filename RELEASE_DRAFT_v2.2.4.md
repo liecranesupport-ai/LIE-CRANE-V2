@@ -1,5 +1,7 @@
 # LIE_CRANE V2 — V2.2.4 public release record
 
+> **Archived historical record — not the current installation guide.** For the current APK and instructions, use the [latest release](https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/latest) and [installation guide](docs/INSTALL.md).
+
 **Published release tag:** `LIECRANEV2`  
 **Public release name:** `LIE_CRANE V2`  
 **Public release URL:** https://github.com/liecranesupport-ai/LIE-CRANE-V2/releases/tag/LIECRANEV2  

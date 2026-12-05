@@ -39,6 +39,8 @@ This release adds LICCON 3 alongside LICCON 1 and 2. The Client Portal brings to
 
 ## Installation
 
+For V2.5.0, the APK file SHA-256 is `51ccd456394d99fc312d400de8a143958af35708666b2d7a69507d11cbad6839`. This public checksum is not the private signing key.
+
 [English installation guide](docs/INSTALL.md) · [دليل التثبيت والتحديث بالعربية](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)
 
 Use the [Android installation guide](docs/INSTALL.md) for the release details, file checksum and update instructions. If Android rejects an update over a licensed installation, contact support before removing the installed app.

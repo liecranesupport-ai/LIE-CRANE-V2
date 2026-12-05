@@ -26,6 +26,12 @@ No. The publisher reports verified developer identity and signing-key ownership 
 ### How do I install or update the app?
 Read the [installation and update guide](INSTALL.md) ([العربية](https://liecranesupport-ai.github.io/LIE-CRANE-V2/ar/#install)). If the app cannot open, use the [project Facebook page](https://www.facebook.com/profile.php?id=61595205793839) for installation assistance only. Do not share credentials, license keys or customer information publicly.
 
+### What if installation or an update fails?
+See the [troubleshooting and local checksum instructions](INSTALL.md#troubleshooting-installation-and-updates). Keep the licensed installation and Play Protect enabled; do not remove the app or clear data before speaking with support.
+
+### Is the file checksum a secret?
+No. SHA-256 is published to help verify the downloaded file. It is not the private app signing key or a certificate fingerprint.
+
 ## Date and calculator
 
 ### Which LICCON generations are supported?
